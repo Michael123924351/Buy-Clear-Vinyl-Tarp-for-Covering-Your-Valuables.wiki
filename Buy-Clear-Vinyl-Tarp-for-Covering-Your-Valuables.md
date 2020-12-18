@@ -8,7 +8,7 @@ Quality of vinyl tarps is a primary consideration while choosing to buy the righ
 
 Clear vinyl tarps can also be used as weather covers at restaurants and commercial buildings. By installing good quality [ clear vinyl tarp](https://www.coversandall.ca/clear-vinyl-tarp-20mil-size-6-x-20.html), you can effectively resist rain, wind, snow, harmful UV rays of the sun, etc. Vinyl tarps can be fixed on to wooden or aluminum frames to make fixed weather shields also be installed at different places.
 
-In any case, you need to decide the thickness of the vinyl to base used, and the appropriate gauge needed to be chosen. Vinyl sheets range from thinner variants as 6 gauge or 8 gauge to thickest ones as 60 gauge or 89 gauge. The [highest-grade clear vinyl tarps ] are also fire-resistant, so they can be effectively used at the fireplace or in industrial settings where the need to resist heat.  
+In any case, you need to decide the thickness of the vinyl to base used, and the appropriate gauge needed to be chosen. Vinyl sheets range from thinner variants as 6 gauge or 8 gauge to thickest ones as 60 gauge or 89 gauge. The highest-grade clear vinyl tarps are also fire-resistant, so they can be effectively used at the fireplace or in industrial settings where the need to resist heat.  
 
 **## Heavy-duty vinyl tarps**
 
